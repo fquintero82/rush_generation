@@ -84,7 +84,7 @@ def hlm_kernel(timesteps, nhills,
       melt_factor = parameters[i,11]
       inf_factor = parameters[i,12]
       per_factor = parameters[i,13]
-      for t in range(0,(timesteps)):
+      for t in range(timesteps):
         _precipitation = precipitation[i,t] #mm/hour
         _evapotranspiration = evapotranspiration[i,t] #mm/day
         _temperature = temperature[i,t] #celsius
