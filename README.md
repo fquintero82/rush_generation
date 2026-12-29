@@ -5,7 +5,8 @@
 Create a conda environment named `rush-generation` and install dependencies from `requirements.txt`:
 
 ```bash
-conda env remove -y -n rush-generation
+# Optional: remove an existing environment first
+# conda env remove -y -n rush-generation
 conda create -n rush-generation cudatoolkit python=3.11 -y
 conda activate rush-generation
 pip install -r requirements.txt
